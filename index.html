@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Farhat’s Living Library — Rainlight Edition</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="title">📚 Farhat’s Living Library</div>
+        <div class="subtitle">Rainlight Edition — Your calm reading sanctuary</div>
+      </div>
+
+      <div class="controls">
+        <input id="searchBox" class="search" placeholder="Search by title, author, category or notes…" />
+        <select id="categoryFilter" class="select">
+          <option value="All">All Categories</option>
+        </select>
+        <button id="addToggle" class="btn small">➕ Add Book</button>
+        <label class="rainToggle">
+          <input id="rainToggle" type="checkbox" />
+          ☔ Rain
+        </label>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="progressSection" class="progressFrame">
+        <div class="progressInfo">Read <span id="readCount">0</span> of <span id="totalCount">0</span> books</div>
+        <div class="progressBar"><div id="progressFill"></div></div>
+      </section>
+
+      <section id="libraryRoot"></section>
+
+      <form id="addForm" class="addForm hidden">
+        <h3>Add a book to your library</h3>
+        <input name="title" placeholder="Title (required)" required />
+        <input name="author" placeholder="Author" />
+        <input name="category" placeholder="Category (e.g., Philosophy, Python)" />
+        <input name="read" placeholder="Read / website link (optional)" />
+        <input name="pdf" placeholder="PDF link (optional)" />
+        <textarea name="note" placeholder="Personal note (optional)"></textarea>
+        <div class="formRow">
+          <button type="submit" class="btn">Add Book</button>
+          <button type="button" id="addCancel" class="btn secondary">Cancel</button>
+        </div>
+      </form>
+    </main>
+
+    <footer class="foot">
+      <div>Made with ❤️ for Farhat — offline & personal</div>
+      <div class="hint">Tip: your library saves automatically in this browser (local only).</div>
+    </footer>
+  </div>
+
+  <!-- Background rain audio (toggleable) -->
+    <audio id="rainSound" src="rain.mp3" loop></audio>
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
